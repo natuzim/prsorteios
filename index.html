@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sorteio de Robux PR</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background-color: #ff0000;
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+    h1 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+    input {
+      padding: 10px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      margin-bottom: 15px;
+      outline: none;
+      text-align: center;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      background-color: white;
+      color: red;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    button:hover {
+      background-color: #ffe6e6;
+    }
+  </style>
+</head>
+<body>
+  <h1>Sorteio de Robux PR</h1>
+  <input type="text" id="nome" placeholder="Insira seu nome do Discord">
+  <button onclick="enviar()">Enviar Ticket</button>
+
+  <script>
+    function enviar() {
+      const nome = document.getElementById('nome').value.trim();
+      if(nome === '') {
+        alert('Por favor, insira seu nome do Discord.');
+        return;
+      }
+      alert('Ticket enviado para o sorteio! Nome: ' + nome);
+    }
+  </script>
+</body>
+</html>
